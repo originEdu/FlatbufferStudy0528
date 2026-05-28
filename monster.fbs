@@ -1,0 +1,31 @@
+﻿enum Grade:int{
+  Normal =0,
+  Rare,
+  Legendary
+}
+
+table Item {
+  id:int;
+  name:string;
+  grade:Grade;
+}
+
+table Weapon{
+  id:int;
+  name:string;
+  damage:int;
+  grade:Grade;
+}
+
+table Monster {
+  id:int;
+  name:string;
+  health:int;
+  mp:int;
+  gold:int;
+  level:int;
+  items:[Item];
+  weapon:Weapon;
+}
+
+root_type Monster;
